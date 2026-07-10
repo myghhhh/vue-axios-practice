@@ -11,7 +11,7 @@ export default {
 </script>
 
 <template>
-
+  <p>首页</p>
 <HelloWorld/>
 
 </template>
